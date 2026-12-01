@@ -15,6 +15,6 @@ spec:
     spec:
       containers:
         - name: roadmap-service
-          image: clouddevopsproject-roadmap-service:latest
+          image: floci-aws-ecr-registry:5000/clouddevopsproject-roadmap-service:4
           ports:
             - containerPort: 8080
